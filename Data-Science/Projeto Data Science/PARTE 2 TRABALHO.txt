@@ -1,0 +1,11 @@
+PARTE 2 ENTREGA PARCIAL DO TRABALHO (REGRESSÃO LINEAR E NÃO LINEAR)
+
+  Nas linhas 20, 21, 22, 23 e 24 de RegressaoLinearNaoLinear.py, é criada uma linha reta explicando como o qtdReviews
+    muda conforme as avaliações mudam.
+
+  Na linha 27 e 28 de RegressaoLinearNaoLinear.py, a fórmula usada como base pra definir a função exponencial é (Y=a⋅ebX+c),
+    onde o curve_fit encontra os parâmetros que ajustam a curva aos dados X e Y, e o pred prevê os valores pela curva.
+
+  Na linha 33 de RegressaoLinearNaoLinear.py (def curva_gauss_y), é feita a média e o desvio padrão de qtdReviews
+
+  Da linha 43 para baixo, são criados os 2 gráficos, com suas estilizações.
